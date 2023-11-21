@@ -1,5 +1,8 @@
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
 
 ### ENIAC- Electronic Numerical Integrator and Calculator
-![PIC1](https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/a14ae09d-90ff-4541-80e8-0dc27cbe5771)
+
+<p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/bfcdd430-0f85-4577-8383-173badb37f0f" width="50%" height=50%>
+
+
 
