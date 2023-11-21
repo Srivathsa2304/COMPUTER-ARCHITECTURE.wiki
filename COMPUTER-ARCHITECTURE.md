@@ -51,7 +51,17 @@ The efficiency of computers has seen significant improvements across the five ge
 
 * **Fifth Generation:** The integration of very large scale integration (VLSI) chips and advancements in parallel processing and specialized architectures further enhanced efficiency. Energy-efficient designs became a priority, especially with the proliferation of mobile devices and the push for environmentally friendly computing solutions.
 
+**4) POWER CONSUMPTION:**
 
+* **First Generation :** High Power Consumption - Vacuum tube-based computers, such as ENIAC, consumed vast amounts of power. The tubes generated significant heat and required extensive cooling systems, contributing to high energy consumption.
+
+* **Second Generation :** Transistor Efficiency - The advent of transistors in the second generation marked a significant improvement in power consumption. Transistors were more energy-efficient and generated less heat compared to vacuum tubes, contributing to a reduction in overall power requirements.
+
+* **Third Generation :** Integrated Circuit Advancements - The use of integrated circuits further improved power efficiency. These circuits were smaller, consumed less energy, and contributed to a reduction in the physical size of computers, as well as their associated power needs.
+
+* **Fourth Generation :** Microprocessor Efficiency - The introduction of microprocessors in the fourth generation led to a substantial increase in power efficiency. These integrated chips were more energy-efficient and allowed for the development of smaller, more portable computers with lower power requirements.
+
+* **Fifth Generation :** Energy-Efficient Designs - With the integration of Very Large Scale Integration (VLSI) and advancements in semiconductor technology, the fifth generation has seen a continued focus on energy efficiency. Design considerations for laptops, mobile devices, and data centers prioritize minimizing power consumption, reflecting an ongoing commitment to sustainability in computing.
 
 
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
