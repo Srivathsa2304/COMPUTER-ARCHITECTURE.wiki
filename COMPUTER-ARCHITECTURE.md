@@ -3,7 +3,7 @@
 ### 5 Generations of computers : 
 
 
-<p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/f6b791fe-df16-4a81-9207-562cc4e9b004" width=50% height=50%>
+<p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/f6b791fe-df16-4a81-9207-562cc4e9b004" width=75% height=75%>
 
 
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
