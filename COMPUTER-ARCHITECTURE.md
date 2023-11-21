@@ -1,5 +1,12 @@
 # THE HISTORY OF COMPUTERS
 
+### 5 Generations of computers
+* First Generation: Vacuum Tubes.
+* Second Generation: Transistors.
+* Third Generation: Integrated Circuits.
+* Fourth Generation: Microprocessors.
+* Fifth Generation: Artificial Intelligence.
+
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
 
 ### ENIAC- Electronic Numerical Integrator and Calculator
