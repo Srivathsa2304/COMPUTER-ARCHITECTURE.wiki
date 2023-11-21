@@ -14,6 +14,17 @@ There have been transformative changes in
 * Power Consumption
 * Reliability
 
+**1) SIZE:**
+The evolution of computers across five generations has witnessed remarkable changes in terms of size. 
+
+* In the first generation, computers filled entire rooms, with vacuum tubes dominating the landscape. 
+* The second generation brought about a reduction in size, thanks to the advent of transistors. 
+* Integrated circuits in the third generation marked a significant size decrease, enabling computers to become more compact. 
+* The fourth generation introduced microprocessors, leading to the development of personal computers that were significantly smaller. 
+* Finally, the fifth generation has seen a further reduction in size with the integration of very large scale integration (VLSI) chips, contributing to the creation of sleek and powerful devices, including laptops and mobile devices. 
+
+From room-sized machines to portable and pocket-sized devices, the size evolution across these generations reflects the incredible progress in computer technology.
+
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
 
 ### ENIAC- Electronic Numerical Integrator and Calculator
