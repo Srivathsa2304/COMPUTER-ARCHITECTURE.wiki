@@ -25,6 +25,24 @@ The evolution of computers across five generations has witnessed remarkable chan
 
 From room-sized machines to portable and pocket-sized devices, the size evolution across these generations reflects the incredible progress in computer technology.
 
+**2) COST:**
+
+* **First Generation:**  High Cost - The first computers, like the ENIAC, were custom-built and extraordinarily expensive, often funded by government agencies or large institutions due to the high cost of manufacturing and maintaining vacuum tube-based systems.
+
+* **Second Generation:** Cost Reduction with Transistors - The introduction of transistors led to a significant reduction in costs compared to vacuum tubes. Transistors were smaller, more durable, and less expensive to produce, making computers more accessible to a broader range of organizations.
+
+* **Third Generation:** Further Cost Reduction with Integrated Circuits - The use of integrated circuits brought another wave of cost reduction. These circuits were smaller, more reliable, and cheaper to manufacture than discrete transistors, making computers more commercially viable.
+
+* **Fourth Generation:** Microprocessor Revolution and Mass Production - The advent of microprocessors allowed for standardized components and mass production, leading to a significant drop in costs. Personal computers became more affordable, contributing to the democratization of computing.
+
+* **Fifth Generation:** Continued Affordability with VLSI - Very Large Scale Integration (VLSI) technology and advanced manufacturing processes have continued the trend of cost reduction. Standardized components and efficient production methods have made computing devices, including laptops and mobile phones, more cost-effective and widely accessible.
+
+**3) EFFICIENCY:**
+
+
+
+
+
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
 
 ### ENIAC- Electronic Numerical Integrator and Calculator
