@@ -110,7 +110,8 @@ Funded by - United states army
 **Performance:**  ENIAC could perform 1900 additions (basic arithmetic operations) in one second. 
 In contrast, today's computers can perform billions (or even trillions) of operations in a second.
 
-* Unlike today's computers with keyboards and screens, ENIAC's programming was a hands-on process. People had to physically plug in cables and set switches to tell the machine what to do.
+* Unlike today's computers with keyboards and screens, ENIAC's programming was a hands-on process. People had to physically plug in cables and set switches to tell the machine what to do
+* To give ENIAC information, people used punched cards. These were like early computer versions of input devices
 
 <p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/7b548cb0-aecd-41d2-837b-b718a5117cd7" width=50% height=50%>
 
