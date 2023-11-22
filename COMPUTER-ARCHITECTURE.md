@@ -93,5 +93,6 @@ The efficiency of computers has seen significant improvements across the five ge
 
 **ENIAC :** Electronic Numerical Integrator and Computer, built by J. Presper Eckert and John V. Mauchly was a general-purpose computer.
 
+Funded by - United states army
 
 
