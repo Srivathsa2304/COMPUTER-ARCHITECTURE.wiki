@@ -107,6 +107,9 @@ Funded by - United states army
 
 **Speed:** Despite being much larger, ENIAC was incredibly slower than today's computers. ENIAC was over 100 million times slower than modern computers.
 
+**Performance:**  ENIAC could perform 1900 additions (basic arithmetic operations) in one second. 
+In contrast, today's computers can perform billions (or even trillions) of operations in a second.
+
 <p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/7b548cb0-aecd-41d2-837b-b718a5117cd7" width=50% height=50%>
 
 <p align="center"> punched cards
