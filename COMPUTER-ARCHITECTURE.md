@@ -75,6 +75,14 @@ The efficiency of computers has seen significant improvements across the five ge
 
 * **Fifth Generation:** High Reliability and Fault Tolerance - Advances in Very Large Scale Integration (VLSI) and sophisticated error detection and correction techniques have significantly increased the reliability of computers in the fifth generation. Fault-tolerant designs and redundancy measures contribute to highly reliable computing systems, especially in critical applications and data centers.
 
+### First Generation Computers
+
+* Main electronic component – Vacuum tube
+* Main memory – Magnetic drums and magnetic tapes
+* Power – Consume a lot of electricity and generates a lot of heat
+* Speed and size – Very slow and very large in size (often taking up entire room)
+* Input/output devices – Punched cards and paper tape
+* Examples – ENIAC, UNIVAC1, IBM 650, IBM 701, etc.
 
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
 
@@ -84,9 +92,5 @@ The efficiency of computers has seen significant improvements across the five ge
 
 **ENIAC :** Electronic Numerical Integrator and Computer, built by J. Presper Eckert and John V. Mauchly was a general-purpose computer.
 
-* Main electronic component – Vacuum tube
-* Main memory – Magnetic drums and magnetic tapes
-* Power – Consume a lot of electricity and generates a lot of heat
-* Speed and size – Very slow and very large in size (often taking up entire room)
-* Input/output devices – Punched cards and paper tape.
+
 
