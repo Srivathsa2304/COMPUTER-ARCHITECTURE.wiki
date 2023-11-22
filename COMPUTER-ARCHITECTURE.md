@@ -65,15 +65,15 @@ The efficiency of computers has seen significant improvements across the five ge
 
 **5) RELIABILITY**
 
-* **First Generation (1940s-1950s):** Low Reliability - Vacuum tube-based computers in the first generation were prone to frequent failures and downtime. The tubes were delicate and often had a short lifespan, leading to less reliable computing systems.
+* **First Generation:** Low Reliability - Vacuum tube-based computers in the first generation were prone to frequent failures and downtime. The tubes were delicate and often had a short lifespan, leading to less reliable computing systems.
 
-* **Second Generation (1950s-1960s):** Improved Reliability with Transistors - The transition to transistors significantly enhanced the reliability of computers. Transistors were more durable and had a longer lifespan than vacuum tubes, resulting in more stable and dependable systems.
+* **Second Generation:** Improved Reliability with Transistors - The transition to transistors significantly enhanced the reliability of computers. Transistors were more durable and had a longer lifespan than vacuum tubes, resulting in more stable and dependable systems.
 
-* **Third Generation (1960s-1970s):** Enhanced Stability with Integrated Circuits - The use of integrated circuits further improved reliability. These circuits reduced the number of physical connections, minimizing points of failure, and contributed to increased stability in computer systems.
+* **Third Generation:** Enhanced Stability with Integrated Circuits - The use of integrated circuits further improved reliability. These circuits reduced the number of physical connections, minimizing points of failure, and contributed to increased stability in computer systems.
 
-* **Fourth Generation (1970s-1980s):** Microprocessor Advances - The introduction of microprocessors continued the trend of improved reliability. Standardized components and the integration of more functions into a single chip reduced the complexity of systems, leading to more reliable and user-friendly computers.
+* **Fourth Generation:** Microprocessor Advances - The introduction of microprocessors continued the trend of improved reliability. Standardized components and the integration of more functions into a single chip reduced the complexity of systems, leading to more reliable and user-friendly computers.
 
-* **Fifth Generation (1980s-Present):** High Reliability and Fault Tolerance - Advances in Very Large Scale Integration (VLSI) and sophisticated error detection and correction techniques have significantly increased the reliability of computers in the fifth generation. Fault-tolerant designs and redundancy measures contribute to highly reliable computing systems, especially in critical applications and data centers.
+* **Fifth Generation:** High Reliability and Fault Tolerance - Advances in Very Large Scale Integration (VLSI) and sophisticated error detection and correction techniques have significantly increased the reliability of computers in the fifth generation. Fault-tolerant designs and redundancy measures contribute to highly reliable computing systems, especially in critical applications and data centers.
 
 
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
