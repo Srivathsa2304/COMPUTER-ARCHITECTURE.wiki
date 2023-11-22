@@ -118,4 +118,5 @@ In contrast, today's computers can perform billions (or even trillions) of opera
 
 <p align="center"> punched cards
 
+* Programming for typical calculations required from half an hour to a whole day
 * ENIAC was a general-purpose machine, meaning it could be used for various tasks. However, it had limitations. One notable limitation was its relatively small storage capacity, and programming it was a difficult process
