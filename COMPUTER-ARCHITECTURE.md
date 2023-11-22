@@ -82,6 +82,7 @@ The efficiency of computers has seen significant improvements across the five ge
 * Power – Consume a lot of electricity and generates a lot of heat
 * Speed and size – Very slow and very large in size (often taking up entire room)
 * Input/output devices – Punched cards and paper tape
+* Programming language – machine language
 * Examples – ENIAC, UNIVAC1, IBM 650, IBM 701, etc.
 
 ## THE FIRST ELECTRONIC COMPUTER - ENIAC
