@@ -88,4 +88,5 @@ The efficiency of computers has seen significant improvements across the five ge
 * Main memory – Magnetic drums and magnetic tapes
 * Power – Consume a lot of electricity and generates a lot of heat
 * Speed and size – Very slow and very large in size (often taking up entire room)
+* Input/output devices – Punched cards and paper tape.
 
