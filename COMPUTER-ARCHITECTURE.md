@@ -104,3 +104,5 @@ Funded by - United states army
 * In total, ENIAC used 18,000 vacuum tubes
 
 <p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/7b548cb0-aecd-41d2-837b-b718a5117cd7" width=50% height=50%>
+
+<p align="center"> punched cards
