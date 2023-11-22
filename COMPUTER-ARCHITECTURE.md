@@ -95,4 +95,7 @@ The efficiency of computers has seen significant improvements across the five ge
 
 Funded by - United states army
 
+**ENIAC was a general-purpose machine used for computing artillery-firing tables**
+
+Artillery firing tables: 
 
