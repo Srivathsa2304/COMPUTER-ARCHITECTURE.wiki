@@ -84,5 +84,8 @@ The efficiency of computers has seen significant improvements across the five ge
 
 **ENIAC :** Electronic Numerical Integrator and Computer, built by J. Presper Eckert and John V. Mauchly was a general-purpose computer.
 
-
+* Main electronic component – Vacuum tube
+* Main memory – Magnetic drums and magnetic tapes
+* Power – Consume a lot of electricity and generates a lot of heat
+* Speed and size – Very slow and very large in size (often taking up entire room)
 
