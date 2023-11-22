@@ -97,5 +97,5 @@ Funded by - United states army
 
 **ENIAC was a general-purpose machine used for computing artillery-firing tables**
 
-Artillery firing tables: 
+Artillery firing tables: Large-caliber weapons designed to launch military weapons over long distances
 
