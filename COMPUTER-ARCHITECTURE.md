@@ -103,7 +103,9 @@ Funded by - United states army
 * Each of the 20 10-digit registers was 2 feet long 
 * In total, ENIAC used 18,000 vacuum tubes
 
-**Size:** ENIAC was about 100 times larger in physical size compared to modern computers.
+**Size:** ENIAC was about 100 times larger in physical size compared to modern computers
+
+**Speed:** Despite being much larger, ENIAC was incredibly slower than today's computers. ENIAC was over 100 million times slower than modern computers.
 
 <p align="center"> <img src="https://github.com/Srivathsa2304/COMPUTER-ARCHITECTURE/assets/103250421/7b548cb0-aecd-41d2-837b-b718a5117cd7" width=50% height=50%>
 
