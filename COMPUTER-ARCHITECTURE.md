@@ -97,7 +97,7 @@ Funded by - United states army
 
 **ENIAC was a general-purpose machine used for computing artillery-firing tables**
 
-Artillery firing tables: Large-caliber weapons designed to launch military weapons over long distances
+**Artillery firing tables:** Large-caliber weapons designed to launch military weapons over long distances
 
 * ENIAC is the U-shaped computer, which was 80 feet long by 8.5 feet high and several feet wide 
 * Each of the 20 10-digit registers was 2 feet long 
