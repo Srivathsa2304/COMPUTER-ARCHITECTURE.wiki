@@ -99,3 +99,6 @@ Funded by - United states army
 
 Artillery firing tables: Large-caliber weapons designed to launch military weapons over long distances
 
+* ENIAC is the U-shaped computer, which was 80 feet long by 8.5 feet high and several feet wide 
+* Each of the 20 10-digit registers was 2 feet long 
+* In total, ENIAC used 18,000 vacuum tubes
